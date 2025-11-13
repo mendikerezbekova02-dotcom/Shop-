@@ -12,7 +12,7 @@ function App() {
   return (
     <AuthProvider>
       <CartProvider>
-        <Router>
+        <Router basename="/first-page-/">
           <Layout>
             <Routes>
               <Route path="/" element={<Home />} />
