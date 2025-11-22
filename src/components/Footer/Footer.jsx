@@ -50,10 +50,10 @@ export default function Footer() {
                         <a href="tel:+79988887766">📞 +7 (998) 888-77-66</a>
                     </p>
                     <p className="footer__contact-item">
-                        <a href="mailto:info@yuvelirka.uz">✉️ info@yuvelirka.uz</a>
+                        <a href="mailto:info@yuvelirka.uz">✉️ info@yuvelirka.kg</a>
                     </p>
                     <p className="footer__contact-item">
-                        📍 Ташкент, ул. Мирабад, 45
+                        📍 bishkek, ул. Мирабад, 45
                     </p>
                     <p className="footer__hours">
                         Пн-Пт: 9:00-18:00<br/>
