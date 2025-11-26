@@ -59,7 +59,7 @@ export default function ProductDetail() {
               <span className="spec__value">{product.stones}</span>
             </div>
           </div>
-          <button className="product-detail__btn" onClick={handleAddToCart}>ПОСМОТРЕТЬ</button>
+          <button className="product-detail__btn" onClick={handleAddToCart}>В КОРЗИНУ</button>
         </div>
       </div>
 

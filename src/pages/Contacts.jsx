@@ -56,9 +56,9 @@ function Contacts() {
                 </div>
                 <div className="contact-item__content">
                   <h3>Телефон</h3>
-                  <p><a href="tel:+79988887766">+7 (998) 888-77-66</a></p>
-                  <p><a href="tel:+79988887767">+7 (998) 888-77-67</a></p>
-                  <p className="contact-item__info">Пн-Пт: 9:00-18:00, Сб-Вс: 10:00-17:00</p>
+                  <p><a href="tel:+996553207607">+ (996) 553-20-76-07</a></p>
+                  <p><a href="tel:+996553207607">+ (996) 553-20-76-07</a></p>
+                  <p className="contact-item__info">Пн-Пт: 24/7, Сб-Вс: 10:00-17:00</p>
                 </div>
               </div>
 
@@ -80,8 +80,8 @@ function Contacts() {
                 </div>
                 <div className="contact-item__content">
                   <h3>Адрес</h3>
-                  <p>Ташкент, ул. Мирабад, дом 45</p>
-                  <p>Торговый центр "Сатро", 2-й этаж</p>
+                  <p>,Бишкек, ул. Чуй проспект, 155</p>
+                  <p>Торговый центр "Цум", 2-й этаж</p>
                   <p className="contact-item__info">Местонахождение магазина на карте</p>
                 </div>
               </div>
@@ -92,7 +92,7 @@ function Contacts() {
                 </div>
                 <div className="contact-item__content">
                   <h3>Время работы</h3>
-                  <p>Пн - Пт: 09:00 - 18:00</p>
+                  <p>Пн - Пт:24/7</p>
                   <p>Сб: 10:00 - 17:00</p>
                   <p>Вс: 11:00 - 16:00</p>
                 </div>
@@ -155,7 +155,7 @@ function Contacts() {
                     name="phone"
                     value={formData.phone}
                     onChange={handleChange}
-                    placeholder="+7 (___) ___-__-__"
+                    placeholder=" (+996)___"
                   />
                 </div>
 
@@ -206,7 +206,7 @@ function Contacts() {
             </div>
             <div className="faq-item">
               <h3>🚚 Какая стоимость доставки?</h3>
-              <p>Доставка по Ташкенту бесплатна при заказе от 100 000 сўм. По регионам - от 50 000 сўм.</p>
+              <p>Доставка по всему  Кыргызстану бесплатно при заказе от 500сом. По регионам - 200сом.</p>
             </div>
             <div className="faq-item">
               <h3>🛡️ Есть ли гарантия?</h3>

@@ -54,7 +54,7 @@ export default function Home() {
                         <div><span>Примерный вес:</span> 0.86 г</div>
                         <div><span>Вставка:</span> Бриллиант (23 шт, 0.069 карата)</div>
                     </div>
-                    <button className="banner__btn" onClick={handleBannerAddToCart}>ПОСМОТРЕТЬ</button>
+                    <button className="banner__btn" onClick={handleBannerAddToCart}>В КОРЗИНУ</button>
                 </div>
             </section>
 

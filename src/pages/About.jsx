@@ -1,5 +1,6 @@
 import '../style/About.css';
 import aboutImage from '../assets/img1.png';
+import { Link } from 'react-router-dom'
 
 function About() {
   return (
@@ -135,7 +136,7 @@ function About() {
         <div className="container">
           <h2>Готовы найти идеальное украшение?</h2>
           <p>Посетите наш каталог и откройте мир роскоши</p>
-          <a href="/catalog" className="cta-button">Перейти в Каталог</a>
+          <Link to="/catalog" className="cta-button">Перейти в Каталог</Link>
         </div>
       </section>
     </div>
